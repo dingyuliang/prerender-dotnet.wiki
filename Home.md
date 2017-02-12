@@ -1,6 +1,6 @@
 Welcome to the prerender-dotnet wiki!
 
-Prerender-dotnet provides 2 different levels solutions for prerender.
+Prerender-dotnet provides 2 different levels 3 solutions for prerender.
 
 * Application Level
     * [Prerender Middleware for ASP.NET](https://github.com/dingyuliang/prerender-dotnet/wiki/Prerender-Middleware-for-ASP.NET)
