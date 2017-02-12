@@ -8,6 +8,7 @@
 Install-Package DotNetCoreOpen.PrenderMiddleware  
 ```
 * Configuration File 
+
       Add PrerenderConfiguration.json in your ASP.NET Core project by following below content format:
         ```
 	{
