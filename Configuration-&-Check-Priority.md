@@ -18,10 +18,10 @@
   * CrawlerUserAgentPattern: 
 
     If there is no _escaped_fragment_, then it will check CrawlerUserAgentPattern. If you don't have CrawlerUserAgentPattern option in web.config, we will use default value: 
-
+```
 (google)|(bing)|(Slurp)|(DuckDuckBot)|(YandexBot)|(baiduspider)|(Sogou)|(Exabot)|(ia_archiver)|(facebot)|(facebook)|(twitterbot)|(rogerbot)|(linkedinbot)|(embedly)|(quora)|(pinterest)|(slackbot)|(redditbot)|(Applebot)|(WhatsApp)|(flipboard)|(tumblr)|(bitlybot)|(Discordbot)
-
-    If the request user agent matches this regex pattern, it will use Prerender service.
+```
+  If the request user agent matches this regex pattern, it will use Prerender service.
 
   * Default file extension ignore.
 
