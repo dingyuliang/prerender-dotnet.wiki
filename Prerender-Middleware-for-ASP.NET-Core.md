@@ -13,22 +13,23 @@ Install-Package DotNetCoreOpen.PrenderMiddleware
 
 ```
     {
-    "PrerenderConfiguration": {
-         "ServiceUrl": "http://localhost:3000",
-	 "Token": null,
-	 "CrawlerUserAgentPattern": null,
-	 "WhiteListPattern": null,
-	 "BlackListPattern": "lib|css|js",
-	 "AdditionalExtensionPattern": null,
-	 "ProxyUrl": null,
-	 "ProxyPort": 80
-    }
+         "PrerenderConfiguration": 
+         {
+             "ServiceUrl": "http://localhost:3000",
+	     "Token": null,
+	     "CrawlerUserAgentPattern": null,
+	     "WhiteListPattern": null,
+	     "BlackListPattern": "lib|css|js",
+	     "AdditionalExtensionPattern": null,
+	     "ProxyUrl": null,
+	     "ProxyPort": 80
+         }
     }
 ```
 
 * Add code in startup.cs
      
-  ** Step 1: Use AddPrerenderConfig() in ConfigurationBuilder
+  1 Step 1: Use AddPrerenderConfig() in ConfigurationBuilder
 
         var builder = new ConfigurationBuilder()
                 .SetBasePath(env.ContentRootPath)
@@ -38,13 +39,13 @@ Install-Package DotNetCoreOpen.PrenderMiddleware
                 .AddPrerenderConfig() 
                 .AddEnvironmentVariables();
 
-  ** Step 2: Configure Configuration Option in ServiceCollections
+  2 Step 2: Configure Configuration Option in ServiceCollections
       
 	    // Prerender Step 2: Add Options.
             services.AddOptions();
             services.ConfigureSection<PrerenderConfiguration>(Configuration);
 	
-  ** Step 3: Configure Prerender Middleware in IApplicationBuilder
+  3 Step 3: Configure Prerender Middleware in IApplicationBuilder
       
             // Prerender Step 3: UsePrerender, before others.
             app.UsePrerender();	
