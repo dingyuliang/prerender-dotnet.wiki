@@ -37,6 +37,7 @@ This is an application level middleware solution for prerender. This can be used
 <prerender ServiceUrl="http://localhost:3000" Token="" WhiteListPattern="" BlackListPattern="" AdditionalExtensionPattern="" ProxyUrl="" ProxyPort="80"></prerender>
 ``` 
   If you want to add your own CrawlerUserAgentPattern which is different from default, you can add an attribute on prerender element; Otherwise, don't add CrawlerUserAgentPattern attribute.
+
   More configuration setting detail, please go to [here](http://www.google.com)
 
 ### Sample code
