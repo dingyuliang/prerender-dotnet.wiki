@@ -38,12 +38,15 @@ _\\.vxml|js|css|less|png|jpg|jpeg|gif|pdf|doc|txt|zip|mp3|rar|exe
 if the relative URL matches this, it won't use prerender service.
 
  * AdditionalExtensionPattern
+
    This is the similar regex pattern as default file extension ignore regex pattern. If you specify any AdditionalExtensionPattern, if the relative URL matches this and passes above checks , it won't use prerender service.
  
  * BlackListPattern
+
    If you specify any BlackListPattern, if the raw URL matches this and passes above checks , it won't use prerender service.
 
  * WhiteListPattern
+
    If you specify any WhiteListPattern, if the raw URL matches this and passes above checks , it will use prerender service.
 
- * last, if it passes above checks, it won't use prerender service.
+ * At last, if it passes above checks, it won't use prerender service.
