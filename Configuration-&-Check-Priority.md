@@ -1,5 +1,7 @@
 
-#### Web.config Setting Options:
+#### Configuration Setting Options.
+**  This page is applicable for both ASP.NET Module web.config configuration setting and ASP.NET Core Middleware PrerenderConfiguration.json.**
+
   * ServiceUrl: The prerender service URL, either prerender.io company service, http://service.prerender.io; Or the service you build by your own
   * Token: If the prerender service has token, please set this option, otherwise, leave it EMPTY.
   * WhiteListPattern: Specify the URL regex pattern which always need  
