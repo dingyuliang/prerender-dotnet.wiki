@@ -1,4 +1,4 @@
-This is an application level middleware solution for prerender.
+This is an application level middleware solution for prerender. This can be used for both ASP.NET WebForm and MVC.
 
 ### Requirements
 * .NET Framework 4.6.2
