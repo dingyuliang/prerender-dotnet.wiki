@@ -56,3 +56,5 @@ You can download the sample project from:
 
 https://github.com/dingyuliang/prerender-dotnet/tree/master/src/DotNetCorePrerender/DotNetCoreOpen.PrerenderMiddleware.Mvc
 
+Test Page: ~/Home/About
+
