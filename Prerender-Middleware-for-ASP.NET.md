@@ -7,7 +7,7 @@ This is an application level middleware solution for prerender. This can be used
 ### User Guide
 #### Download from Nuget: 
 ```
-**Install-Package DotNetOpen.PrerenderModule  **
+Install-Package DotNetOpen.PrerenderModule
 ```
 #### Configure PrerenderHttpModule in your ASP.NET or ASP.NET MVC project, there are two ways to configure: 
   
