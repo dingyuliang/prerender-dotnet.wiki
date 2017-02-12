@@ -1,3 +1,4 @@
+This is an application level middleware solution for prerender.
 
 ### Requirements
 * .NETStandard 1.6
