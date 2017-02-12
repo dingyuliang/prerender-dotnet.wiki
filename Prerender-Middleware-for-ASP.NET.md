@@ -31,3 +31,5 @@ Install-Package DotNetOpen.PrerenderModule
 You can download the sample project from: 
 
 https://github.com/dingyuliang/prerender-dotnet/tree/master/src/DotNetPrerender/DotNetOpen.PrerenderModule.Mvc
+
+Test Page: ~/Home/About
