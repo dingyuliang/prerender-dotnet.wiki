@@ -9,12 +9,24 @@
   * Token: 
 
   If the prerender service has token, please set this option, otherwise, leave it EMPTY.
-  * WhiteListPattern: Specify the URL regex pattern which always need  
+  * WhiteListPattern: 
+
+  Specify the URL regex pattern which you want to use Prerender service. 
   * BlackListPattern:
+
+  Specify the URL regex pattern which you don't want to use Prerender service.
   * AdditionalExtensionPattern:
+
+  Specify the file extension regex pattern which you don't want to use Prerender service.
   * ProxyUrl:
+
+  If you use proxy server for your application, please specify proxy server url.
   * ProxyPort:
+
+  If you use proxy server for your application, please specify proxy server port.
   * CrawlerUserAgentPattern:
+
+  If you use different crawler user agent pattern than default, please specify here. 
   
 ### Check Priority from top to bottom, highest to lowest.
   * Rule 1: \_escaped_fragment\_ 
