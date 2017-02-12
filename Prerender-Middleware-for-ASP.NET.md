@@ -9,7 +9,8 @@ This is an application level middleware solution for prerender. This can be used
 ```
 **Install-Package DotNetOpen.PrerenderModule  **
 ```
-#### Configure PrerenderHttpModule in your ASP.NET or ASP.NET MVC project, there are two ways to configure:   
+#### Configure PrerenderHttpModule in your ASP.NET or ASP.NET MVC project, there are two ways to configure: 
+  
       * Option 1: Use UsePrestartForPrenderModule app setting. Once UsePrestartForPrenderModule is true, it means we will use PreApplicationStartMethodAttribute to dynamically load the http module.
 
         ```
