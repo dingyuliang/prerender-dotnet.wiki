@@ -2,6 +2,7 @@
 ## Configuration Setting Options.
 **This page is applicable for both ASP.NET Module web.config configuration setting and ASP.NET Core Middleware PrerenderConfiguration.json.**
 
+### Options
   * ServiceUrl: The prerender service URL, either prerender.io company service, http://service.prerender.io; Or the service you build by your own
   * Token: If the prerender service has token, please set this option, otherwise, leave it EMPTY.
   * WhiteListPattern: Specify the URL regex pattern which always need  
@@ -10,7 +11,8 @@
   * ProxyUrl:
   * ProxyPort:
   * CrawlerUserAgentPattern:
-  Check Priority from top to bottom, highest to lowest.
+  
+### Check Priority from top to bottom, highest to lowest.
   * _escaped_fragment_: 
 
     PrerenderHttpModule supports _escaped_fragment_ query string, if you have _escaped_fragment_ in your query string, it will use Prerender service.
