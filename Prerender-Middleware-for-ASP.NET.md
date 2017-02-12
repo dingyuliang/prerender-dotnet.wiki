@@ -5,9 +5,9 @@ This is an application level middleware solution for prerender. This can be used
 * Microsoft.Web.Infrastructure (>= 1.0.0)
 
 ### User Guide
-* Download from Nuget: 
+* **Download from Nuget**: 
 ```
-Install-Package DotNetOpen.PrerenderModule  
+**Install-Package DotNetOpen.PrerenderModule  **
 ```
 * Configure PrerenderHttpModule in your ASP.NET or ASP.NET MVC project, there are two ways to configure:   
       * Option 1: Use UsePrestartForPrenderModule app setting. Once UsePrestartForPrenderModule is true, it means we will use PreApplicationStartMethodAttribute to dynamically load the http module.
@@ -23,11 +23,11 @@ Install-Package DotNetOpen.PrerenderModule
         ```
 
 * Configure web.config for prerender options.
-  * Add Configuration Section
+  * **Add Configuration Section**
 ```
 <section name="prerender" type="DotNetOpen.PrerenderModule.Configuration.PrerenderConfigurationSection, DotNetOpen.PrerenderModule" />
 ```
-  * Add Configuration Element
+  * **Add Configuration Element**
 ```
 <!--prerender settings-->
 <!--CrawlerUserAgentPattern: "(baiduspider)|(facebookexternalhit)|(twitterbot)|(rogerbot)|(linkedinbot)|(embedly)|(quora link preview)|(showyoubot)|(outbrain)|(pinterest)|(google\\.com)|(slackbot)|(vkShare)|(W3C_Validator)|(redditbot)|(Applebot)|(WhatsApp)|(flipboard)|(tumblr)|(bitlybot)|(SkypeUriPreview)|(nuzzel)|(Discordbot)|(Google Page Speed)|(x\\-bufferbot)"-->
