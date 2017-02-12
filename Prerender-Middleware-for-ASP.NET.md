@@ -25,6 +25,7 @@ Install-Package DotNetOpen.PrerenderModule
 <!--AdditionalExtensionPattern: will only check extension-->
 <prerender ServiceUrl="http://localhost:3000" Token="" WhiteListPattern="" BlackListPattern="" AdditionalExtensionPattern="" ProxyUrl="" ProxyPort="80"></prerender>
 ``` 
+  If you want to add your own CrawlerUserAgentPattern which is different from default, you can add an attribute on prerender element; Otherwise, don't add CrawlerUserAgentPattern attribute.
 
 ### Sample code
 You can download the sample project from: 
