@@ -29,9 +29,7 @@
 ```
   If the request user agent matches this regex pattern, it will use Prerender service.
 
-  * Default file extension ignore.
-
-    There is a default file extension regex pattern: 
+  * Default file extension ignore regex pattern.
 ```
 _\\.vxml|js|css|less|png|jpg|jpeg|gif|pdf|doc|txt|zip|mp3|rar|exe
 |wmv|doc|avi|ppt|mpg|mpeg|tif|wav|mov|psd|ai|xls|mp4|m4a|swf|dat|dmg
@@ -40,3 +38,12 @@ _\\.vxml|js|css|less|png|jpg|jpeg|gif|pdf|doc|txt|zip|mp3|rar|exe
 if the relative URL matches this, it won't use prerender service.
 
  * AdditionalExtensionPattern
+   This is the similar regex pattern as default file extension ignore regex pattern. If you specify any AdditionalExtensionPattern, if the relative URL matches this and passes above checks , it won't use prerender service.
+ 
+ * BlackListPattern
+   If you specify any BlackListPattern, if the raw URL matches this and passes above checks , it won't use prerender service.
+
+ * WhiteListPattern
+   If you specify any WhiteListPattern, if the raw URL matches this and passes above checks , it will use prerender service.
+
+ * last, if it passes above checks, it won't use prerender service.
