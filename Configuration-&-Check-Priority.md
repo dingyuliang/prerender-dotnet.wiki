@@ -12,12 +12,21 @@
   * CrawlerUserAgentPattern:
   Check Priority from top to bottom, highest to lowest.
   * _escaped_fragment_: 
+
     PrerenderHttpModule supports _escaped_fragment_ query string, if you have _escaped_fragment_ in your query string, it will use Prerender service.
 
   * CrawlerUserAgentPattern: 
-    If there is no _escaped_fragment_, then it will check CrawlerUserAgentPattern. If you don't have CrawlerUserAgentPattern option in web.config, we will use default value: (google)|(bing)|(Slurp)|(DuckDuckBot)|(YandexBot)|(baiduspider)|(Sogou)|(Exabot)|(ia_archiver)|(facebot)|(facebook)|(twitterbot)|(rogerbot)|(linkedinbot)|(embedly)|(quora)|(pinterest)|(slackbot)|(redditbot)|(Applebot)|(WhatsApp)|(flipboard)|(tumblr)|(bitlybot)|(Discordbot)
+
+    If there is no _escaped_fragment_, then it will check CrawlerUserAgentPattern. If you don't have CrawlerUserAgentPattern option in web.config, we will use default value: 
+
+(google)|(bing)|(Slurp)|(DuckDuckBot)|(YandexBot)|(baiduspider)|(Sogou)|(Exabot)|(ia_archiver)|(facebot)|(facebook)|(twitterbot)|(rogerbot)|(linkedinbot)|(embedly)|(quora)|(pinterest)|(slackbot)|(redditbot)|(Applebot)|(WhatsApp)|(flipboard)|(tumblr)|(bitlybot)|(Discordbot)
+
     If the request user agent matches this regex pattern, it will use Prerender service.
 
   * Default file extension ignore.
-    There is a default file extension regex pattern: _\\.vxml|js|css|less|png|jpg|jpeg|gif|pdf|doc|txt|zip|mp3|rar|exe|wmv|doc|avi|ppt|mpg|mpeg|tif|wav|mov|psd|ai|xls|mp4|m4a|swf|dat|dmg|iso|flv|m4v|torrent_, if the relative URL matches this, it won't use prerender service.
-  * AdditionalExtensionPattern
+
+    There is a default file extension regex pattern: _\\.vxml|js|css|less|png|jpg|jpeg|gif|pdf|doc|txt|zip|mp3|rar|exe|wmv|doc|avi|ppt|mpg|mpeg|tif|wav|mov|psd|ai|xls|mp4|m4a|swf|dat|dmg|iso|flv|m4v|torrent_, 
+
+if the relative URL matches this, it won't use prerender service.
+
+ * AdditionalExtensionPattern
