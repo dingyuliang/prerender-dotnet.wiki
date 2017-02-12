@@ -18,7 +18,9 @@ Install-Package DotNetOpen.PrerenderModule
 
       * Option 2: Use Web.config to configure PrerenderHttpModule (set UsePrestartForPrenderModule = false), please make sure you use Integrated Mode for application pool.
 
+        ```
         <add key="UsePrestartForPrenderModule" value="false" />
+        ```
 
 * Configure web.config for prerender options.
   * Add Configuration Section
