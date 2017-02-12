@@ -47,7 +47,7 @@ This is an application level middleware solution for prerender. This can be used
 ``` 
   If you want to add your own CrawlerUserAgentPattern which is different from default, you can add an attribute on prerender element; Otherwise, don't add CrawlerUserAgentPattern attribute.
 
-  More configuration setting detail, please go to [Configuration & Check Priority](https://github.com/dingyuliang/prerender-dotnet/wiki/Configuration-&-Check-Priority)
+  More configuration setting details, please go to [Configuration & Check Priority](https://github.com/dingyuliang/prerender-dotnet/wiki/Configuration-&-Check-Priority)
 
 ### Sample code
 You can download the sample project from: 
