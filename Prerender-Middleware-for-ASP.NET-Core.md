@@ -11,7 +11,7 @@ Install-Package DotNetCoreOpen.PrenderMiddleware
 
   Add PrerenderConfiguration.json in your ASP.NET Core project by following below content format:
 
-{
+    {
     "PrerenderConfiguration": {
          "ServiceUrl": "http://localhost:3000",
 	 "Token": null,
@@ -22,7 +22,7 @@ Install-Package DotNetCoreOpen.PrenderMiddleware
 	 "ProxyUrl": null,
 	 "ProxyPort": 80
     }
-}
+    }
 
 * Add code in startup.cs
      
