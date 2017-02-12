@@ -1,7 +1,7 @@
 This is an application level middleware solution for prerender. This can be used for both ASP.NET WebForm and MVC.
 
 ### Requirements
-* .NET Framework 4.6.2
+* .NET Framework 4.0
 * Microsoft.Web.Infrastructure (>= 1.0.0)
 
 ### User Guide
@@ -34,7 +34,14 @@ This is an application level middleware solution for prerender. This can be used
 <!--CrawlerUserAgentPattern: "(baiduspider)|(facebookexternalhit)|(twitterbot)|(rogerbot)|(linkedinbot)|(embedly)|(quora link preview)|(showyoubot)|(outbrain)|(pinterest)|(google\\.com)|(slackbot)|(vkShare)|(W3C_Validator)|(redditbot)|(Applebot)|(WhatsApp)|(flipboard)|(tumblr)|(bitlybot)|(SkypeUriPreview)|(nuzzel)|(Discordbot)|(Google Page Speed)|(x\\-bufferbot)"-->
 <!--WhiteListPattern, BlackListPattern: will check raw URL, which includes query string-->
 <!--AdditionalExtensionPattern: will only check extension-->
-<prerender ServiceUrl="http://localhost:3000" Token="" WhiteListPattern="" BlackListPattern="" AdditionalExtensionPattern="" ProxyUrl="" ProxyPort="80"></prerender>
+<prerender ServiceUrl="http://localhost:3000" 
+           Token="" 
+           WhiteListPattern="" 
+           BlackListPattern="" 
+           AdditionalExtensionPattern="" 
+           ProxyUrl="" 
+           ProxyPort="80">
+</prerender>
 ``` 
   If you want to add your own CrawlerUserAgentPattern which is different from default, you can add an attribute on prerender element; Otherwise, don't add CrawlerUserAgentPattern attribute.
 
