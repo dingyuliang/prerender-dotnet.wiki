@@ -17,7 +17,13 @@
   Specify the URL regex pattern which you don't want to use Prerender service.
   * AdditionalExtensionPattern:
 
-  Specify the file extension regex pattern which you don't want to use Prerender service.
+  Specify the file extension regex pattern in addition to default one, which you don't want to use Prerender service.
+  Below is the default file extension regex pattern:
+```
+_\\.vxml|js|css|less|png|jpg|jpeg|gif|pdf|doc|txt|zip|mp3|rar|exe
+|wmv|doc|avi|ppt|mpg|mpeg|tif|wav|mov|psd|ai|xls|mp4|m4a|swf|dat|dmg
+|iso|flv|m4v|torrent
+```
   * ProxyUrl:
 
   If you use proxy server for your application, please specify proxy server url.
@@ -27,6 +33,14 @@
   * CrawlerUserAgentPattern:
 
   If you use different crawler user agent pattern than default, please specify here. 
+  Below is the default CrawlerUserAgentPattern
+```
+(google)|(bing)|(Slurp)|(DuckDuckBot)|(YandexBot)|(baiduspider)
+|(Sogou)|(Exabot)|(ia_archiver)|(facebot)|(facebook)|(twitterbot)
+|(rogerbot)|(linkedinbot)|(embedly)|(quora)|(pinterest)|(slackbot)
+|(redditbot)|(Applebot)|(WhatsApp)|(flipboard)|(tumblr)|(bitlybot)
+|(Discordbot)
+```
   
 ### Check Priority from top to bottom, highest to lowest.
   * Rule 1: \_escaped_fragment\_ 
