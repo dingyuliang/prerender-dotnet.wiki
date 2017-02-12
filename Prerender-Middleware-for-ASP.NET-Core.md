@@ -9,7 +9,7 @@ Install-Package DotNetCoreOpen.PrenderMiddleware
 ```
 * Configuration File 
 
-      Add PrerenderConfiguration.json in your ASP.NET Core project by following below content format:
+  Add PrerenderConfiguration.json in your ASP.NET Core project by following below content format:
 
 	{
 	  "PrerenderConfiguration": {
@@ -26,7 +26,7 @@ Install-Package DotNetCoreOpen.PrenderMiddleware
 
 * Add code in startup.cs
      
-** Step 1: Use AddPrerenderConfig() in ConfigurationBuilder
+  ** Step 1: Use AddPrerenderConfig() in ConfigurationBuilder
 
         var builder = new ConfigurationBuilder()
                 .SetBasePath(env.ContentRootPath)
@@ -36,17 +36,19 @@ Install-Package DotNetCoreOpen.PrenderMiddleware
                 .AddPrerenderConfig() 
                 .AddEnvironmentVariables();
 
-** Step 2: Configure Configuration Option in ServiceCollections
+  ** Step 2: Configure Configuration Option in ServiceCollections
       
 	    // Prerender Step 2: Add Options.
             services.AddOptions();
             services.ConfigureSection<PrerenderConfiguration>(Configuration);
 	
-** Step 3: Configure Prerender Middleware in IApplicationBuilder
+  ** Step 3: Configure Prerender Middleware in IApplicationBuilder
       
             // Prerender Step 3: UsePrerender, before others.
             app.UsePrerender();	
       
 ### Sample code
-You can download the sample project from: https://github.com/dingyuliang/prerender-dotnet/tree/master/src/DotNetCorePrender/DotNetCoreOpen.PrenderMiddleware.Mvc
+You can download the sample project from: 
+
+https://github.com/dingyuliang/prerender-dotnet/tree/master/src/DotNetCorePrender/DotNetCoreOpen.PrenderMiddleware.Mvc
 
