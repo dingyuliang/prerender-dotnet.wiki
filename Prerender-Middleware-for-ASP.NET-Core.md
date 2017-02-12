@@ -28,6 +28,8 @@ Install-Package DotNetCoreOpen.PrerenderMiddleware
     }
 ```
 
+  More configuration setting details, please go to [Configuration & Check Priority](https://github.com/dingyuliang/prerender-dotnet/wiki/Configuration-&-Check-Priority)
+
 * Add code in startup.cs
      
   Step 1: Use AddPrerenderConfig() in ConfigurationBuilder
