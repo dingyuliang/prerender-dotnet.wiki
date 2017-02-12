@@ -13,7 +13,7 @@
   * CrawlerUserAgentPattern:
   
 ### Check Priority from top to bottom, highest to lowest.
-  * _escaped_fragment_: 
+  * __escaped_fragment__: 
 
     PrerenderHttpModule supports _escaped_fragment_ query string, if you have _escaped_fragment_ in your query string, it will use Prerender service.
 
