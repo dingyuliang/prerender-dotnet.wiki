@@ -1,4 +1,31 @@
-      ** Step 1: Use AddPrerenderConfig() in ConfigurationBuilder
+
+### Requirements
+* .NETStandard 1.6
+
+### User Guide
+* Download from Nuget: 
+```
+Install-Package DotNetCoreOpen.PrenderMiddleware  
+```
+* Configuration File 
+      Add PrerenderConfiguration.json in your ASP.NET Core project by following below content format:
+        ```
+	{
+	  "PrerenderConfiguration": {
+	    "ServiceUrl": "http://localhost:3000",
+	    "Token": null,
+	    "CrawlerUserAgentPattern": null,
+	    "WhiteListPattern": null,
+	    "BlackListPattern": "lib|css|js",
+	    "AdditionalExtensionPattern": null,
+	    "ProxyUrl": null,
+	    "ProxyPort": 80
+	  }
+	}
+        ```
+* Add code in startup.cs
+     
+** Step 1: Use AddPrerenderConfig() in ConfigurationBuilder
       
         ```
         var builder = new ConfigurationBuilder()
