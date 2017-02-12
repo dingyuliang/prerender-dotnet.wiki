@@ -5,11 +5,11 @@ This is an application level middleware solution for prerender. This can be used
 * Microsoft.Web.Infrastructure (>= 1.0.0)
 
 ### User Guide
-* **Download from Nuget**: 
+#### Download from Nuget: 
 ```
 **Install-Package DotNetOpen.PrerenderModule  **
 ```
-* Configure PrerenderHttpModule in your ASP.NET or ASP.NET MVC project, there are two ways to configure:   
+#### Configure PrerenderHttpModule in your ASP.NET or ASP.NET MVC project, there are two ways to configure:   
       * Option 1: Use UsePrestartForPrenderModule app setting. Once UsePrestartForPrenderModule is true, it means we will use PreApplicationStartMethodAttribute to dynamically load the http module.
 
         ```
@@ -22,12 +22,12 @@ This is an application level middleware solution for prerender. This can be used
         <add key="UsePrestartForPrenderModule" value="false" />
         ```
 
-* Configure web.config for prerender options.
-  * **Add Configuration Section**
+#### Configure web.config for prerender options.
+  * Add Configuration Section
 ```
 <section name="prerender" type="DotNetOpen.PrerenderModule.Configuration.PrerenderConfigurationSection, DotNetOpen.PrerenderModule" />
 ```
-  * **Add Configuration Element**
+  * Add Configuration Element
 ```
 <!--prerender settings-->
 <!--CrawlerUserAgentPattern: "(baiduspider)|(facebookexternalhit)|(twitterbot)|(rogerbot)|(linkedinbot)|(embedly)|(quora link preview)|(showyoubot)|(outbrain)|(pinterest)|(google\\.com)|(slackbot)|(vkShare)|(W3C_Validator)|(redditbot)|(Applebot)|(WhatsApp)|(flipboard)|(tumblr)|(bitlybot)|(SkypeUriPreview)|(nuzzel)|(Discordbot)|(Google Page Speed)|(x\\-bufferbot)"-->
@@ -36,7 +36,7 @@ This is an application level middleware solution for prerender. This can be used
 <prerender ServiceUrl="http://localhost:3000" Token="" WhiteListPattern="" BlackListPattern="" AdditionalExtensionPattern="" ProxyUrl="" ProxyPort="80"></prerender>
 ``` 
   If you want to add your own CrawlerUserAgentPattern which is different from default, you can add an attribute on prerender element; Otherwise, don't add CrawlerUserAgentPattern attribute.
-  Setting Options:
+#### WEb.config Setting Options:
   * ServiceUrl: The prerender service URL, either prerender.io company service, http://service.prerender.io; Or the service you build by your own
   * Token: If the prerender service has token, please set this option, otherwise, leave it EMPTY.
   * WhiteListPattern: Specify the URL regex pattern which always need  
