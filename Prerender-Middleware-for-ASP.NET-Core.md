@@ -6,7 +6,7 @@ This is an application level middleware solution for prerender.
 ### User Guide
 * Download from Nuget: 
 ```
-Install-Package DotNetCoreOpen.PrenderMiddleware  
+Install-Package DotNetCoreOpen.PrerenderMiddleware
 ```
 * Configuration File 
 
@@ -54,5 +54,5 @@ Install-Package DotNetCoreOpen.PrenderMiddleware
 ### Sample code
 You can download the sample project from: 
 
-https://github.com/dingyuliang/prerender-dotnet/tree/master/src/DotNetCorePrender/DotNetCoreOpen.PrenderMiddleware.Mvc
+https://github.com/dingyuliang/prerender-dotnet/tree/master/src/DotNetCorePrerender/DotNetCoreOpen.PrerenderMiddleware.Mvc
 
