@@ -29,7 +29,7 @@ Install-Package DotNetCoreOpen.PrenderMiddleware
 
 * Add code in startup.cs
      
-  1 Step 1: Use AddPrerenderConfig() in ConfigurationBuilder
+  Step 1: Use AddPrerenderConfig() in ConfigurationBuilder
 
         var builder = new ConfigurationBuilder()
                 .SetBasePath(env.ContentRootPath)
@@ -39,13 +39,13 @@ Install-Package DotNetCoreOpen.PrenderMiddleware
                 .AddPrerenderConfig() 
                 .AddEnvironmentVariables();
 
-  2 Step 2: Configure Configuration Option in ServiceCollections
+  Step 2: Configure Configuration Option in ServiceCollections
       
 	    // Prerender Step 2: Add Options.
             services.AddOptions();
             services.ConfigureSection<PrerenderConfiguration>(Configuration);
 	
-  3 Step 3: Configure Prerender Middleware in IApplicationBuilder
+  Step 3: Configure Prerender Middleware in IApplicationBuilder
       
             // Prerender Step 3: UsePrerender, before others.
             app.UsePrerender();	
