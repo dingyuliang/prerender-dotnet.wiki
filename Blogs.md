@@ -1,1 +1,1 @@
-Please click [here](http://netopensource.com/tag/prerender/) to get a series blogs for prerender.
+Please click [here](http://dingyuliang.me/tag/prerender/) to get a series blogs for prerender.
